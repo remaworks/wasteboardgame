@@ -1,0 +1,17 @@
+packages:
+  "framer-motion": "Animations for dice rolling, tokens moving across the board, and popups"
+  "canvas-confetti": "Celebration effect when a player wins the game"
+  "@types/canvas-confetti": "Types for canvas confetti"
+
+images:
+  - path: "artifacts/waste-board-game/public/images/board-bg.png"
+    description: "A soft, illustrated paper texture background with subtle green and earthy tones, perfect for a nature-themed board game"
+    aspect_ratio: "16:9"
+  - path: "artifacts/waste-board-game/public/images/eco-hero.png"
+    description: "A cute, cartoonish illustration of a glowing Earth superhero with a green cape, vibrant and friendly"
+    aspect_ratio: "1:1"
+
+notes:
+  - Completely frontend-only application
+  - Uses framer-motion layout animations for seamless player token movement between grid squares
+  - Hot-seat multiplayer implementation using React Context for turn-based state
